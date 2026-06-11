@@ -38,3 +38,6 @@ git commit -m "docs: add README.md"
 git push origin main
 git branch
 git checkout -b new-feature
+
+Виконала: Литвинчук Ольга
+   
